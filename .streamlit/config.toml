@@ -1,0 +1,22 @@
+[theme]
+base = "light"
+primaryColor = "#087568"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F5F4"
+textColor = "#172E36"
+font = "sans-serif"
+headingFont = "serif"
+greenColor = "#087568"
+linkColor = "#086759"
+borderColor = "#CDDCD9"
+dataframeHeaderBackgroundColor = "#E4EFED"
+baseRadius = "0.65rem"
+buttonRadius = "0.45rem"
+showWidgetBorder = true
+paddingTop = "1.75rem"
+
+[client]
+showErrorDetails = false
+
+[browser]
+gatherUsageStats = false
